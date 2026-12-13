@@ -1,18 +1,264 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primer proyecto HTML</title>
+
+    <title>Sistema de Gestión de Ventas</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f4f7;
+            color: #333;
+        }
+
+        header {
+            background-color: #17324d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #087f8c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d9e9a0;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section, aside {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #087f8c;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        aside {
+            background-color: #eaf4f5;
+        }
+
+        iframe {
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: #17324d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer h3 {
+            color: white;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Sistema de Gestión de Ventas</h1>
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Sistema de Gestión de Ventas</h1>
+        <p>Organiza tus clientes, productos y ventas en un solo lugar.</p>
+    </header>
 
-    <h2>Plataforma para administrar clientes, productos y facturación.</h2>
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <h3>Desarrollado por: ARTURO GEOVANNY CHALACAN PASPUEL</h3>
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio">
+            <h2>Bienvenidos a nuestro proyecto</h2>
+
+            <p>
+                Te ofrecemos una propuesta tecnológica para facilitar
+                la administración de ventas, clientes y productos
+                de pequeños negocios y emprendimientos.
+            </p>
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+        <section id="quienes-somos">
+
+            <h2>¿Quiénes Somos?</h2>
+
+            <article>
+
+                <p>
+                    Somos un proyecto académico enfocado en el desarrollo
+                    de una plataforma web para apoyar la gestión de ventas
+                    de pequeños emprendimientos y negocios comerciales.
+                    Nuestro propósito es facilitar el registro y organización
+                    de clientes, productos, pedidos y facturación desde un
+                    solo espacio. La plataforma busca reducir errores en el
+                    manejo manual de información, mantener datos ordenados
+                    y permitir consultas rápidas sobre las operaciones del
+                    negocio. También está pensada para ayudar a controlar
+                    el inventario, revisar las ventas realizadas y conocer
+                    qué productos tienen mayor movimiento. Este proyecto
+                    representa una propuesta de solución tecnológica
+                    sencilla, adaptable y útil para emprendimientos que
+                    desean mejorar su organización y ofrecer una atención
+                    más eficiente a sus clientes.
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900"
+                    alt="Gestión de ventas y análisis de información">
+
+            </article>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios">
+
+            <h2>Nuestros Servicios</h2>
+
+            <ul>
+                <li>Registro y administración de clientes.</li>
+                <li>Control de productos e inventario.</li>
+                <li>Registro y seguimiento de ventas.</li>
+                <li>Gestión de pedidos y facturación.</li>
+                <li>Consulta de reportes de ventas.</li>
+            </ul>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <p>
+                <strong>Nombre:</strong>
+                Arturo Geovanny Chalacan
+            </p>
+
+            <p>
+                <strong>Correo electrónico:</strong>
+                <a href="mailto:chalacan1993@gmail.com">
+                    chalacan1993@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Teléfono:</strong>
+                <a href="tel:+593963967625">
+                    0963967625
+                </a>
+            </p>
+
+            <p>
+                <strong>Redes sociales:</strong>
+                <a href="https://www.facebook.com/" target="_blank">
+                    Facebook
+                </a>
+                |
+                <a href="https://www.instagram.com/" target="_blank">
+                    Instagram
+                </a>
+            </p>
+
+        </section>
+
+        <!-- INFORMACIÓN ADICIONAL -->
+        <aside>
+
+            <h2>Información Adicional</h2>
+
+            <p>
+                <strong>Promoción:</strong>
+                Asesoría inicial gratuita.
+            </p>
+
+            <p>
+                <strong>Horario de atención:</strong>
+                Lunes a viernes, de 08:00 a 17:00.
+            </p>
+
+            <p>
+                Organiza tu negocio y mejora el control de tus ventas.
+            </p>
+
+        </aside>
+
+        <!-- VIDEO DE YOUTUBE -->
+        <section>
+
+            <h2>Video relacionado con la gestión de ventas</h2>
+
+            <p>
+                Conoce la importancia de administrar correctamente
+                las ventas de un emprendimiento.
+            </p>
+
+            <<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/AEK4qBr7EIA"
+    title="Video sobre gestión de ventas"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+</iframe>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <h3>Arturo Geovanny Chalacan</h3>
+
+        <p>Asignatura: Desarrollo Web</p>
+
+        <p>Año: 2026</p>
+
+        <p>Proyecto académico - Sistema de Gestión de Ventas</p>
+
+        <p>Correo: chalacan1993@gmail.com</p>
+
+        <p>Teléfono: 0963967625</p>
+
+    </footer>
 
 </body>
 </html>
